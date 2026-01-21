@@ -12,7 +12,7 @@ const OPS_DB = "sehaj-project-dt.edw_ops"
 const RSL_STAGING_DB = "sehaj-project-dt.PROD_RSL_STAGE";
 const GCSOutgoing = "sehaj-project-dt.stdtetlexternaltest001/outgoing";
 const GCSLogs = "dt-edw-modernisation-dev/logs";
-const ETL_CURR_DATE = yyyymmdd();
 
 
-module.exports = {STAGING_DB, TAX_DB, TARGET_DB, TARGET_SC,RSL_STAGING_DB, EXTERN_DB, RSL_DB, ENT_DB, MQT_DB, OPS_DB, GCSOutgoing, GCSLogs, ETL_CURR_DATE};
+
+module.exports = {STAGING_DB, TAX_DB, TARGET_DB, TARGET_SC,RSL_STAGING_DB, EXTERN_DB, RSL_DB, ENT_DB, MQT_DB, OPS_DB, GCSOutgoing, GCSLogs};
