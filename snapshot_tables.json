@@ -1,0 +1,15 @@
+[
+    {
+      "name": "scd_system_test_SCD2",
+      "srcDataset": "PROD_SC",
+      "srcTable": "scd_system_test",
+      "tgtDataset": "PROD_SC",
+      "businessKey": ["DC_ID" , "TRAN_ORD_NUM" , "BAK_ORD_LVL"],
+      "changeCols": ["SHP_NUM", "SCH_SHP_DT", "ROUTE", "STOP_NUM", "LANE",
+    "PRIORITY", "WAREHOUSE_NUM", "STATUS", "WAVE_NUM", "TOT_CONT", "TOT_PAL", "TOT_PAL_RCV", "TOT_PAL_STA",
+    "TOT_PAL_LOAD", "DT_TM_RECV", "SHIPMENT_ID"],
+      "softDelete": true,
+      "tz": "Asia/Kolkata"
+    }
+  ]
+  
